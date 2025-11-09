@@ -1,0 +1,23 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`generateLinkedList should generate linked list from values 2 1`] = `
+{
+  "next": {
+    "next": {
+      "next": {
+        "next": {
+          "next": {
+            "next": null,
+            "value": null,
+          },
+          "value": "Asia",
+        },
+        "value": "Africa",
+      },
+      "value": "Europe",
+    },
+    "value": "Australia",
+  },
+  "value": "America",
+}
+`;
